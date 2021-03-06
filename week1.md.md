@@ -8,8 +8,11 @@
 ```
 ### 推回
 ```
-1. git add -A  ==>將所有檔案加入儲存庫
-2. git commit -m "內容"
+1. pwd  ==>查看所在資料夾
+2. cd 回推資料夾名稱/  ==>切換資料夾
+3. git add -A  ==>將所有檔案加入儲存庫
+4. git commit -m "內容"
+5. git push origin main
 ```
 
 ## HTML基本用法
