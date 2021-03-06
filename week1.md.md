@@ -8,8 +8,8 @@
 ```
 ### 推回
 ```
-1. git add -A
-2. 
+1. git add -A  ==>將所有檔案加入儲存庫
+2. git commit -m "內容"
 ```
 
 ## HTML基本用法
