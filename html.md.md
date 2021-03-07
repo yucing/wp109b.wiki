@@ -11,7 +11,7 @@
 ## Quatation
 ```html
 1. <blockquote cite="網址">內文</blockquote>  ==>引文
-2. <q>內文</q>  ==>加入雙引號，EX:<q>Hello!</p>，將呈現"Hello!"
+2. <q>內文</q>  ==>加入雙引號，EX:<q>Hello!</q>，將呈現"Hello!"
 ```
 
 ## Formatting
