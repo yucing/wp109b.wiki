@@ -5,4 +5,5 @@
 1. <img src="照片名稱.jpg" width="寬" height="長">  ==>放上圖片(指定圖片高度)
 2. <img src="照片名稱.jpg">  ==>放上圖片(放上原圖)
 3. <img src="照片名稱.jpg" alt="字" width="500" height="600">  ==>照片跑不出來，會顯示alt""中的字
+4. <p style="color:red;">This is a red paragraph.</p>
 ```
