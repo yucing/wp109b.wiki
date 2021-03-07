@@ -11,8 +11,9 @@
 
 ## Formatting
 ```html
-<b>  ==>加粗體
-<>
+1. <b>內文</b>  ==>加粗體
+2. <strong>內文</strong>  ==>強調內文
+3. 
 ```
 
 ## Hyperlink
