@@ -16,8 +16,10 @@
 12. <body style="background-color:顏色;">  ==>改變背景顏色
 13. <h數字 style="background-color:顏色;">標題</h數字>  ==>將標題背景改變顏色
 14. <p style="background-color:顏色;">段落</p>  ==>將段落背景改變顏色
-15. <h1 style="font-family:字體;">標題</h1>  ==>將標題改變字體
+15. <h數字 style="font-family:字體;">標題</h數字>  ==>將標題改變字體
 16. <p style="font-family:字體;">段落</p>  ==>將段落改變字體
+17. <h數字 style="font-size:xxx%;">標題</h數字>  ==>將標題放大x倍，Ex:300% -> 3倍
+18. <p style="font-size:xxx%;">段落</p>  ==>將段落放大x倍
 ```
 
 ## Color
