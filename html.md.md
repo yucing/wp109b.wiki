@@ -8,6 +8,11 @@
 5. <hr/>  ==>水平線
 6. <pre>內文</pre>  ==>不格式化內文，意旨內文長怎樣，呈現就會是怎樣
 ```
+##Quatation
+```html
+1. <blockquote cite="網址">內文</blockquote>  ==>引文
+2. <q>內文</q>  ==>加入雙引號，EX:<q>Hello!</p>，將呈現"Hello!"
+```
 
 ## Formatting
 ```html
