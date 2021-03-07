@@ -9,25 +9,25 @@
 6. <pre>內文</pre>  ==>不格式化內文，意旨內文長怎樣，呈現就會是怎樣
 ```
 
-## hyperlink
+## Hyperlink
 ```html
 1. <a href="網址">名稱</a>  ==>超連結
 ```
 
-## photo
+## Photo
 ```html
 1. <img src="照片名稱.jpg" width="寬" height="長">  ==>放上圖片(指定圖片高度)
 2. <img src="照片名稱.jpg">  ==>放上圖片(放上原圖)
 3. <img src="照片名稱.jpg" alt="字" width="500" height="600">  ==>照片跑不出來，會顯示alt""中的字
 ```
 
-## hint
+## Hint
 ```html
 1. <h數字 title="提示">標題</h數字>  ==>游標移到標題時，會顯示提示
 2. <p title="提示">段落</p>  ==>將游標移到段落時，會顯示提示
 ```
 
-## style
+## Style
 ```html
 1. <p style="color:顏色;">字</p>  ==>將字的顏色改變
 2. <p style="color:#色碼;">字</p>  ==>將字的顏色改變  (色碼為6位數，每兩個一組，範圍為0~9.a~f，Ex:#ff0000.#ffffff.#000000)
