@@ -20,6 +20,8 @@
 16. <p style="font-family:字體;">段落</p>  ==>將段落改變字體
 17. <h數字 style="font-size:xxx%;">標題</h數字>  ==>將標題放大x倍，Ex:300% -> 3倍
 18. <p style="font-size:xxx%;">段落</p>  ==>將段落放大x倍
+19. <h數字 style="text-align:位置;">標題</h數字>  ==>將標題靠左/靠右/置中(位置:left/center/right)
+20. <p style="text-align:位置;">段落</p>  ==>將段落靠左/靠右/置中(位置:left/center/right)
 ```
 
 ## Color
