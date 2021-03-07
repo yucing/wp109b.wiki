@@ -12,7 +12,6 @@
 ## Color
 ```
 #xx xx xx
- __ __ __
  R  G  B  (紅/綠/藍)
 
 Ex:
