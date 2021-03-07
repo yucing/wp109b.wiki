@@ -34,6 +34,11 @@
 30. <sup>內文</sup>  ==>將內文改為上標
 31. <blockquote cite="網址">內文</blockquote>  ==>引文
 32. <q>內文</q>  ==>加入雙引號，EX:<q>Hello!</q>，將呈現"Hello!"
+33. <abbr title="英文全名">縮寫</abbr>  ==>縮寫(字下面會有底線表示)
+34. <address>地址</address>  ==>顯示地址
+35. <cite>內文</cite>  ==>引用
+36. <bdo dir="rtl">內文</bdo>  ==>將內文倒過來印出
+37. <!-- 內文 -->  ==>新增註解(不會顯示出來)
 ```
 
 ## Color
