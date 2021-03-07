@@ -32,6 +32,8 @@
 28. <ins>內文</ins>  ==>插入內文
 29. <sub>內文</sub>  ==>將內文改為下標
 30. <sup>內文</sup>  ==>將內文改為上標
+31. <blockquote cite="網址">內文</blockquote>  ==>引文
+32. <q>內文</q>  ==>加入雙引號，EX:<q>Hello!</p>，將呈現"Hello!"
 ```
 
 ## Color
