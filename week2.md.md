@@ -14,6 +14,8 @@
 10. <hr/>  ==>水平線
 11. <pre>內文</pre>  ==>不格式化內文，意旨內文長怎樣，呈現就會是怎樣
 12. <body style="background-color:顏色;">  ==>改變背景顏色
+13. <h數字 style="background-color:顏色;">標題</h數字>  ==>將標題背景改變顏色
+14. <p style="background-color:顏色;">段落</p>  ==>將段落背景改變顏色
 ```
 
 ## Color
