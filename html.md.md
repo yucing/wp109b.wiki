@@ -37,4 +37,6 @@
 6. <p style="background-color:顏色;">段落</p>  ==>將段落背景改變顏色
 7. <h1 style="font-family:字體;">標題</h1>  ==>將標題改變字體
 8. <p style="font-family:字體;">段落</p>  ==>將段落改變字體
+9. <h數字 style="font-size:xxx%;">標題</h數字>  ==>將標題放大x倍，Ex:300% -> 3倍
+10. <p style="font-size:xxx%;">段落</p>  ==>將段落放大x倍
 ```
