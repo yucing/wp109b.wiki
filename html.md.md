@@ -35,4 +35,6 @@
 4. <body style="background-color:顏色;">  ==>改變背景顏色
 5. <h數字 style="background-color:顏色;">標題</h數字>  ==>將標題背景改變顏色
 6. <p style="background-color:顏色;">段落</p>  ==>將段落背景改變顏色
+7. <h1 style="font-family:字體;">標題</h1>  ==>將標題改變字體
+8. <p style="font-family:字體;">段落</p>  ==>將段落改變字體
 ```
