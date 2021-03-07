@@ -22,6 +22,16 @@
 18. <p style="font-size:xxx%;">段落</p>  ==>將段落放大x倍
 19. <h數字 style="text-align:位置;">標題</h數字>  ==>將標題靠左/靠右/置中(位置:left/center/right)
 20. <p style="text-align:位置;">段落</p>  ==>將段落靠左/靠右/置中(位置:left/center/right)
+21. <b>內文</b>  ==>加粗體
+22. <strong>內文</strong>  ==>(粗體)強調內文
+23. <i>內文</i>  ==>斜體
+24. <em>內文</em>  ==>(斜體)強調內文
+25. <mark>內文</mark>  ==>標記內文
+26. <small>內文</small>  ==>將內文變小
+27. <del>內文</del>  ==>將內文加刪除線
+28. <ins>內文</ins>  ==>插入內文
+29. <sub>內文</sub>  ==>將內文改為下標
+30. <sup>內文</sup>  ==>將內文改為上標
 ```
 
 ## Color
