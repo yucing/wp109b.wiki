@@ -33,4 +33,6 @@
 2. <p style="color:#色碼;">字</p>  ==>將字的顏色改變  (色碼為6位數，每兩個一組，範圍為0~9.a~f，Ex:#ff0000.#ffffff.#000000)
 3. <h1 style="font-size:數字px;">標題</h1>  ==>改變字的大小
 4. <body style="background-color:顏色;">  ==>改變背景顏色
+5. <h數字 style="background-color:顏色;">標題</h數字>  ==>將標題背景改變顏色
+6. <p style="background-color:顏色;">段落</p>  ==>將段落背景改變顏色
 ```
