@@ -48,13 +48,14 @@
 2. <h數字 style="font-size:xxx%;">標題</h數字>  ==>將標題放大x倍，Ex:300% -> 3倍
 3. <p style="font-size:xxx%;">段落</p>  ==>將段落放大x倍
 ```
-
-## Style
+## Font
 ```html
+1. <h1 style="font-family:字體;">標題</h1>  ==>將標題改變字體
+2. <p style="font-family:字體;">段落</p>  ==>將段落改變字體
+```
 
-7. <h1 style="font-family:字體;">標題</h1>  ==>將標題改變字體
-8. <p style="font-family:字體;">段落</p>  ==>將段落改變字體
-
+## Alignment
+```html
 11. <h數字 style="text-align:位置;">標題</h數字>  ==>將標題靠左/靠右/置中(位置:left/center/right)
 12. <p style="text-align:位置;">段落</p>  ==>將段落靠左/靠右/置中(位置:left/center/right)
 ```
