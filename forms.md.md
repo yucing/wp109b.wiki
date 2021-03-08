@@ -66,3 +66,18 @@
 </form>
 ```
 ![](https://github.com/yucing/wp109b/blob/main/6.png)
+
+## 列表式選單(可多選)
+```html
+<form action="/action_page.php">
+  <label for="cars">Choose a car:</label>
+  <select id="cars" name="cars" size="4" multiple>
+    <option value="volvo">Volvo</option>
+    <option value="saab">Saab</option>
+    <option value="fiat">Fiat</option>
+    <option value="audi">Audi</option>
+  </select><br><br>
+  <input type="submit">
+</form>
+```
+![](https://github.com/yucing/wp109b/blob/main/7.png)
