@@ -68,12 +68,6 @@
 2. <h數字 style="font-size:xxx%;">標題</h數字>  ==>將標題放大x倍，Ex:300% -> 3倍
 3. <p style="font-size:xxx%;">段落</p>  ==>將段落放大x倍
 ```
-## Border
-```html
-1. <h數字 style="border: 數字px 線的種類 顏色/色碼;">標題</h數字>  ==>將標題加入邊框(數字為粗細大小)
-         (solid 實線/dotted虛線(點)/dashed 虛線(條狀))
-2. <h1 style="位置: 數字px;">標題</h1>  ==>在物件外面/邊框外面加空白(位置:padding/margin)
-```
 
 ## Font
 ```html
@@ -85,4 +79,11 @@
 ```html
 1. <h數字 style="text-align:位置;">標題</h數字>  ==>將標題靠左/靠右/置中(位置:left/center/right)
 2. <p style="text-align:位置;">段落</p>  ==>將段落靠左/靠右/置中(位置:left/center/right)
+```
+
+## Border
+```html
+1. <h數字 style="border: 數字px 線的種類 顏色/色碼;">標題</h數字>  ==>將標題加入邊框(數字為粗細大小)
+         (solid 實線/dotted虛線(點)/dashed 虛線(條狀))
+2. <h1 style="位置: 數字px;">標題</h1>  ==>在物件外面/邊框外面加空白(位置:padding/margin)
 ```
