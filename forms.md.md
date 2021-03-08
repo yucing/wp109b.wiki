@@ -23,6 +23,7 @@
 </form> 
 ```
 ![](https://github.com/yucing/wp109b/blob/main/3.png)
+<hr/>
 
 ## 多選式表單
 ```html
@@ -37,6 +38,7 @@
 </form> 
 ```
 ![](https://github.com/yucing/wp109b/blob/main/4.png)
+<hr/>
 
 ## 選單式表單
 ```html
@@ -52,6 +54,7 @@
 </form>
 ```
 ![](https://github.com/yucing/wp109b/blob/main/5.png)
+<hr/>
 
 ## 列表式表單
 ```html
@@ -67,6 +70,7 @@
 </form>
 ```
 ![](https://github.com/yucing/wp109b/blob/main/6.png)
+<hr/>
 
 ## 列表式選單(可多選)
 ```html
