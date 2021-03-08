@@ -68,6 +68,7 @@
 ## Border
 ```html
 1. <h數字 style="border: 數字px 線的種類 顏色/色碼;">標題</h數字>  ==>將標題加入邊框(數字為粗細大小)
+         (solid 實線/dotted虛線(點)/dashed 虛線(條狀))
 ```
 
 ## Font
