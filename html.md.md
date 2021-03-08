@@ -8,6 +8,14 @@
 5. <hr/>  ==>水平線
 6. <pre>內文</pre>  ==>不格式化內文，意旨內文長怎樣，呈現就會是怎樣
 ```
+## Table
+```html
+1. <table>內文</table>  ==>表格
+2. <tr>內文</tr>  ==>一列
+3. <th>內文</th>  ==>表格標題
+4. <td>內文</td>  ==>表格內文
+```
+
 ## Quatation
 ```html
 1. <blockquote cite="網址">內文</blockquote>  ==>引文
