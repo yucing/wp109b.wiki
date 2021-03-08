@@ -104,3 +104,20 @@
 <button type="button" onclick="alert('Hello World!')">Click Me!</button>
 ```
 ![](https://github.com/yucing/wp109b/blob/main/9.png)
+<hr/>
+
+## 可下拉也可自填表單
+```html
+<form action="/action_page.php">
+  <input list="browsers" name="browser">
+  <datalist id="browsers">
+    <option value="Internet Explorer">
+    <option value="Firefox">
+    <option value="Chrome">
+    <option value="Opera">
+    <option value="Safari">
+  </datalist>
+  <input type="submit">
+</form>
+```
+![](https://github.com/yucing/wp109b/blob/main/10.png)
