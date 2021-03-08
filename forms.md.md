@@ -9,6 +9,7 @@
 </form> 
 ```
 ![](https://github.com/yucing/wp109b/blob/main/2.png)
+<hr/>
 
 ## 勾選式表單
 ```html
