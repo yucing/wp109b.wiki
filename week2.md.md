@@ -5,6 +5,7 @@
 
 ## HTML Forms
 * [HTML Forms](forms.md)
+* [HTML Input Type](InputType.md)
 <hr/>
 
 ## HTML CSS
