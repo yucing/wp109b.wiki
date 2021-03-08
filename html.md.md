@@ -10,6 +10,7 @@
 7. <div>內文</div>  ==>加入邊框(會換行)
 8. <span>內文</span>  ==>加入邊框(不會換行)
 ```
+<hr/>
 
 ## List
 ```html
@@ -27,6 +28,7 @@
            。
    </ol>  ==>有順序的列表(1. 2. 3....etc)
 ```
+<hr/>
 
 ## Table
 ```html
@@ -35,6 +37,7 @@
 3. <th>內文</th>  ==>表格標題
 4. <td>內文</td>  ==>表格內文
 ```
+<hr/>
 
 ## Quatation
 ```html
@@ -46,6 +49,7 @@
 6. <bdo dir="rtl">內文</bdo>  ==>將內文倒過來印出
 7. <!-- 內文 -->  ==>新增註解(不會顯示出來)
 ```
+<hr/>
 
 ## Formatting
 ```html
@@ -60,6 +64,7 @@
 9. <sub>內文</sub>  ==>將內文改為下標
 10. <sup>內文</sup>  ==>將內文改為上標
 ```
+<hr/>
 
 ## Hyperlink
 ```html
@@ -67,6 +72,7 @@
 2. <a href="網址" target="_開啟方式">名稱</a>  ==>選擇如何開啟網址
     (self 將原畫面換掉/blank 開啟新分頁/parent 副視窗/top 最頂層視窗)
 ```
+<hr/>
 
 ## Image
 ```html
@@ -82,12 +88,14 @@
    </map>  ==>在圖片的特定範圍插入超連結
      (形狀:rect 方形/circle 圓形/poly 不規則)
 ```
+<hr/>
 
 ## Hint
 ```html
 1. <h數字 title="提示">標題</h數字>  ==>游標移到標題時，會顯示提示
 2. <p title="提示">段落</p>  ==>將游標移到段落時，會顯示提示
 ```
+<hr/>
 
 ## Color
 ```html
@@ -106,6 +114,7 @@
 4. rgba(x,x,x,x)
 5. hsla(x,x%,x%,x)
 ```
+<hr/>
 
 ## Size
 ```html
@@ -113,18 +122,21 @@
 2. <h數字 style="font-size:xxx%;">標題</h數字>  ==>將標題放大x倍，Ex:300% -> 3倍
 3. <p style="font-size:xxx%;">段落</p>  ==>將段落放大x倍
 ```
+<hr/>
 
 ## Font
 ```html
 1. <h1 style="font-family:字體;">標題</h1>  ==>將標題改變字體
 2. <p style="font-family:字體;">段落</p>  ==>將段落改變字體
 ```
+<hr/>
 
 ## Alignment
 ```html
 1. <h數字 style="text-align:位置;">標題</h數字>  ==>將標題靠左/靠右/置中(位置:left/center/right)
 2. <p style="text-align:位置;">段落</p>  ==>將段落靠左/靠右/置中(位置:left/center/right)
 ```
+<hr/>
 
 ## Border
 ```html
