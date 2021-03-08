@@ -8,7 +8,7 @@
   <input type="submit" value="Submit">
 </form> 
 ```
-![](https://github.com/yucing/wp109b/blob/main/2.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/2.png)
 <hr/>
 
 ## 勾選式表單
@@ -22,7 +22,7 @@
   <label for="other">Other</label>
 </form> 
 ```
-![](https://github.com/yucing/wp109b/blob/main/3.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/3.png)
 <hr/>
 
 ## 多選式表單
@@ -37,7 +37,7 @@
   <input type="submit" value="Submit">
 </form> 
 ```
-![](https://github.com/yucing/wp109b/blob/main/4.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/4.png)
 <hr/>
 
 ## 選單式表單
@@ -53,7 +53,7 @@
   <input type="submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/5.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/5.png)
 <hr/>
 
 ## 列表式表單
@@ -69,7 +69,7 @@
   <input type="submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/6.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/6.png)
 <hr/>
 
 ## 列表式選單(可多選)
@@ -85,7 +85,7 @@
   <input type="submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/7.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/7.png)
 <hr/>
 
 ## 填充格
@@ -96,14 +96,14 @@
   <input type="submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/8.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/8.png)
 <hr/>
 
 ## 按鈕
 ```html
 <button type="button" onclick="alert('Hello World!')">Click Me!</button>
 ```
-![](https://github.com/yucing/wp109b/blob/main/9.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/9.png)
 <hr/>
 
 ## 可下拉也可自填表單
@@ -120,4 +120,4 @@
   <input type="submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/10.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/10.png)
