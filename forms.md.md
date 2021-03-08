@@ -52,7 +52,7 @@
 ```
 ![](https://github.com/yucing/wp109b/blob/main/5.png)
 
-## 列表選單
+## 列表式表單
 ```html
 <form action="/action_page.php">
   <label for="cars">Choose a car:</label>
