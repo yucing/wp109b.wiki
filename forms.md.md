@@ -36,3 +36,18 @@
 </form> 
 ```
 ![](https://github.com/yucing/wp109b/blob/main/4.png)
+
+## 選單式表單
+```html
+<form action="/action_page.php">
+  <label for="cars">Choose a car:</label>
+  <select id="cars" name="cars">
+    <option value="volvo">Volvo</option>
+    <option value="saab">Saab</option>
+    <option value="fiat">Fiat</option>
+    <option value="audi">Audi</option>
+  </select>
+  <input type="submit">
+</form>
+```
+https://github.com/yucing/wp109b/blob/main/5.png
