@@ -8,7 +8,7 @@
   <input type="submit" value="Submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/11.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/11.png)
 <hr/>
 
 ## 輸入密碼
@@ -21,7 +21,7 @@
   <input type="submit" value="Submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/12.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/12.png)
 <hr/>
 
 ## 重設
@@ -35,7 +35,7 @@
   <input type="reset">
 </form> 
 ```
-![](https://github.com/yucing/wp109b/blob/main/13.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/13.png)
 <hr/>
 
 ## 選顏色
@@ -46,7 +46,7 @@
   <input type="submit" value="Submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/14.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/14.png)
 <hr/>
 
 ## 選日期
@@ -57,7 +57,7 @@
   <input type="submit" value="Submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/15.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/15.png)
 <hr/>
 
 ## 輸入email
@@ -68,7 +68,7 @@
   <input type="submit" value="Submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/16.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/16.png)
 <hr/>
 
 ## 上傳檔案
@@ -79,7 +79,7 @@
   <input type="submit" value="Submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/17.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/17.png)
 <hr/>
 
 ## 輸入數字
@@ -90,7 +90,7 @@
   <input type="submit" value="Submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/18.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/18.png)
 <hr/>
 
 ## 輸入手機
@@ -102,4 +102,4 @@
   <input type="submit" value="Submit">
 </form>
 ```
-![](https://github.com/yucing/wp109b/blob/main/19.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/19.png)
