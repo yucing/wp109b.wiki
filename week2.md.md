@@ -13,7 +13,7 @@
     4. n {font-family: 字型;}  ==>將所有n標記改變字形
     5. n {font-size: xxx%;}  ==>將所有n標記的字放大縮小
     6. n {border: 數字px 線的種類 顏色/#色碼;}  ==>將所有n標記的字將邊框 
-    7. n {padding/margin: 數字px;}  ==>在物件外面加空白
+    7. n {padding/margin: 數字px;}  ==>在物件外面/邊框外面加空白
 
   </style>
 </head>
