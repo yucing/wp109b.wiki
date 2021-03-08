@@ -65,6 +65,9 @@
 42. <a href="網址">
     <img src="照片名稱.gif" alt="名稱" style="width:數字px;height:數字px;">
     </a>  ==>在圖片插入超連結
+43. <map name="名稱">
+    <area shape="形狀" coords="範圍(初)範圍(末)" alt="名稱" href="網址">
+    </map>  ==>在圖片的特定範圍插入超連結
 ```
 
 ## Color
@@ -103,4 +106,11 @@ Ex:
 2. blank  ==>開啟新分頁
 3. parent  ==>副視窗
 4. top  ==>最頂層視窗
+```
+
+## Shape
+```
+1. rect  ==>方形
+2.circle  ==>圓形
+3. poly  ==>不規則
 ```
