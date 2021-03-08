@@ -12,6 +12,10 @@
 ```
 <hr/>
 
+## HTML Forms
+[forms](https://github.com/yucing/wp109b/wiki/forms.md)
+<hr/>
+
 ## HTML CSS
 ```html
 <head>
