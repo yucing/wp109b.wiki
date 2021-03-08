@@ -62,6 +62,15 @@
 5. <p style="background-color:顏色;">段落</p>  ==>將段落背景改變顏色
 ```
 
+### Color色碼
+```
+1. #xxxxxx
+2. rgb(x,x,x)
+3. hsl(x,x%,x%)
+4. rgba(x,x,x,x)
+5. hsla(x,x%,x%,x)
+```
+
 ## Size
 ```html
 1. <h1 style="font-size:數字px;">標題</h1>  ==>改變字的大小
