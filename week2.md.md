@@ -133,6 +133,6 @@ Ex:
 ## Shape
 ```
 1. rect  ==>方形
-2.circle  ==>圓形
+2. circle  ==>圓形
 3. poly  ==>不規則
 ```
