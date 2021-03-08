@@ -62,6 +62,9 @@
 39. <a href="網址" target="_開啟方式">名稱</a>  ==>選擇如何開啟網址
 40. <h1 style="位置: 數字px;">標題</h1>  ==>在物件外面/邊框外面加空白(位置:padding/margin)
 41. <img src="照片名稱.jpg" alt="名稱" style="width:數字px;height:數字px;">  ==>放上圖片(指定圖片高度)
+42. <a href="網址">
+    <img src="照片名稱.gif" alt="名稱" style="width:數字px;height:數字px;">
+    </a>  ==>在圖片插入超連結
 ```
 
 ## Color
