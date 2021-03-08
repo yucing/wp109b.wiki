@@ -38,7 +38,7 @@
 1. <a href="網址">名稱</a>  ==>超連結
 ```
 
-## Photo
+## Image
 ```html
 1. <img src="照片名稱.jpg" width="寬" height="長">  ==>放上圖片(指定圖片高度)
 2. <img src="照片名稱.jpg">  ==>放上圖片(放上原圖)
