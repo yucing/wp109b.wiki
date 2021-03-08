@@ -173,4 +173,4 @@
          (solid 實線/dotted虛線(點)/dashed 虛線(條狀))
 2. <h1 style="位置: 數字px;">標題</h1>  ==>在物件外面/邊框外面加空白(位置:padding/margin)
 ```
-![](https://github.com/yucing/wp109b/blob/main/1.png)
+![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/1.png)
