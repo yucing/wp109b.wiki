@@ -4,12 +4,12 @@
 <head>
   <style>
 
-    1. n {background-color: 顏色/色碼;}  ==>將所有n標記的背景改變顏色
-    2. n {color: 顏色/色碼;}  ==>將所有n標記的字改變顏色
+    1. n {background-color: 顏色/#色碼;}  ==>將所有n標記的背景改變顏色
+    2. n {color: 顏色/#色碼;}  ==>將所有n標記的字改變顏色
     3. <link rel="名稱" href="網址">  ==>將設定在外面的檔案拉進來
     4. n {font-family: 字型;}  ==>將所有n標記改變字形
     5. n {font-size: xxx%;}  ==>將所有n標記的字放大縮小
-    6. n {border: 數字px 線條種類 顏色/色碼;}  ==>將所有n標記的字將邊框
+    6. n {border: 數字px 線條種類 顏色/#色碼;}  ==>將所有n標記的字將邊框
 
   </style>
 </head>
