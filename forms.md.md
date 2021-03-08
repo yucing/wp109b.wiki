@@ -86,3 +86,14 @@
 </form>
 ```
 ![](https://github.com/yucing/wp109b/blob/main/7.png)
+<hr/>
+
+## 填充格
+```html
+<form action="/action_page.php">
+  <textarea name="message" rows="10" cols="30">The cat was playing in the garden.</textarea>
+  <br><br>
+  <input type="submit">
+</form>
+```
+![](https://github.com/yucing/wp109b/blob/main/8.png)
