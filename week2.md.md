@@ -4,10 +4,11 @@
 <head>
   <style>
 
-    1. body {background-color: 顏色;}  ==>將所有body標記的背景改變顏色
-    2. h數字 {color: 顏色;}  ==>將所有h數字標記的字改變顏色
-    3. p {color: 顏色;}  ==>將所有p標記的字改變顏色
-    4. 
+    1. n {background-color: 顏色;}  ==>將所有n標記的背景改變顏色
+    2. n {color: 顏色;}  ==>將所有n標記的字改變顏色
+    3. <link rel="名稱" href="網址">  ==>將設定在外面的檔案拉進來
+    4. n {font-family: 字型;}  ==>將所有n標記改變字形
+    5. n {font-size: xxx%;}  ==>將所有n標記的字放大縮小
 
   </style>
 </head>
