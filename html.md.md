@@ -60,7 +60,7 @@
 6. <map name="名稱">
    <area shape="形狀" coords="範圍(初)範圍(末)" alt="名稱" href="網址">
    </map>  ==>在圖片的特定範圍插入超連結
-     (形狀:rect 方形.circle 圓形/poly 不規則)
+     (形狀:rect 方形/circle 圓形/poly 不規則)
 ```
 
 ## Hint
