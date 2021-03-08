@@ -1,9 +1,11 @@
 # 第二週筆記
 ## CSS Box Model
 ![](https://github.com/yucing/wp109b/blob/main/1.png)
+<hr/>
 
 ## HTML Forms
 * [HTML Forms](forms.md)
+<hr/>
 
 ## HTML CSS
 ```html
@@ -24,6 +26,7 @@
   </style>
 </head>
 ```
+<hr/>
 
 ## HTML基本用法
 ```html
@@ -94,6 +97,7 @@
 50. <div>內文</div>  ==>加入邊框(會換行)
 51. <span>內文</span>  ==>加入邊框(不會換行)
 ```
+<hr/>
 
 ## Color
 ```
@@ -118,6 +122,7 @@ Ex:
   (圓半徑,彩度,亮度,透度)
 (透度範圍為: 0~1)
 ```
+<hr/>
 
 ## Border
 ```
@@ -125,6 +130,8 @@ Ex:
 2. dotted  ==>虛線(點)
 3. dashed  ==>虛線(條狀)
 ```
+<hr/>
+
 ## Hyperlink
 ```
 1. self  ==>將原畫面換掉
@@ -132,6 +139,7 @@ Ex:
 3. parent  ==>副視窗
 4. top  ==>最頂層視窗
 ```
+<hr/>
 
 ## Shape
 ```
