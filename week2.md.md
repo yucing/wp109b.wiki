@@ -1,15 +1,16 @@
 # 第二週筆記
 ## HTML CSS
 ```html
-1.
 <head>
   <style>
-    body {background-color: 顏色;}  ==>將所有body標記的背景改變顏色
-    h數字 {color: 顏色;}  ==>將所有h數字標記的字改變顏色
-    p {color: 顏色;}  ==>將所有p標記的字改變顏色
+
+    1. body {background-color: 顏色;}  ==>將所有body標記的背景改變顏色
+    2. h數字 {color: 顏色;}  ==>將所有h數字標記的字改變顏色
+    3. p {color: 顏色;}  ==>將所有p標記的字改變顏色
+    4. 
+
   </style>
 </head>
-2.
 ```
 
 ## HTML基本用法
