@@ -14,9 +14,6 @@
 
 ## HTML Forms
 * [HTML Forms](https://github.com/yucing/wp109b/wiki/forms.md)
-<hr/>
-
-## HTML Input Type
 * [Input Type](https://github.com/yucing/wp109b/wiki/InputType.md)
 <hr/>
 
