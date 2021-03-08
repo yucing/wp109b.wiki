@@ -97,3 +97,10 @@
 </form>
 ```
 ![](https://github.com/yucing/wp109b/blob/main/8.png)
+<hr/>
+
+## 按鈕
+```html
+<button type="button" onclick="alert('Hello World!')">Click Me!</button>
+```
+![](https://github.com/yucing/wp109b/blob/main/9.png)
