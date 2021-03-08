@@ -50,4 +50,4 @@
   <input type="submit">
 </form>
 ```
-https://github.com/yucing/wp109b/blob/main/5.png
+![](https://github.com/yucing/wp109b/blob/main/5.png)
