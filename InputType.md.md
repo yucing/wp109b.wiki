@@ -68,7 +68,7 @@
   <input type="submit" value="Submit">
 </form>
 ```
-https://github.com/yucing/wp109b/blob/main/16.png
+![](https://github.com/yucing/wp109b/blob/main/16.png)
 <hr/>
 
 ## 上傳檔案
@@ -90,7 +90,7 @@ https://github.com/yucing/wp109b/blob/main/16.png
   <input type="submit" value="Submit">
 </form>
 ```
-https://github.com/yucing/wp109b/blob/main/18.png
+![](https://github.com/yucing/wp109b/blob/main/18.png)
 <hr/>
 
 ## 輸入手機
