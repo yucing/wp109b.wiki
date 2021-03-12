@@ -1,13 +1,11 @@
 ## CSS Selector
 ```
 selector {property:value; property:value};
-1.
+1. ``` *最好只用一次id*
+```
 #名稱{}
 <p id="名稱">段落</p>
 ==>有名稱標記的段落套用
-```
-**最好只用一次id**
-```
 2.
 .名稱{}
 <p class="名稱">段落</p>
