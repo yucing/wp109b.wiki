@@ -16,12 +16,7 @@
 <hr/>
 
 ## Table
-```html
-1. <table>內文</table>  ==>表格
-2. <tr>內文</tr>  ==>一列
-3. <th>內文</th>  ==>表格標題
-4. <td>內文</td>  ==>表格內文
-```
+* [Table](table.md)
 <hr/>
 
 ## Quatation
