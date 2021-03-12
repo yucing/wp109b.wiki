@@ -19,3 +19,4 @@
 
 10. <sup>內文</sup>  ==>將內文改為上標
 ```
+![](https://github.com/yucing/wp109b/blob/main/photo/formatting.png)
