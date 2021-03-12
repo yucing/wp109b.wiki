@@ -64,3 +64,13 @@ Ex:
 2. circle  ==>圓形
 3. poly  ==>不規則
 ```
+
+## Font
+```
+通用字形
+1. sans-serif ==>無襯線體
+2. serif ==>襯線體
+3. monospace ==>等寬體
+4. cursive ==>手寫體
+5. fantasy ==>幻想體
+```
