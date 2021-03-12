@@ -10,7 +10,7 @@ selector {property:value; property:value};
 ```
 selector | 類別 | 使用
 :------:|:---------:|:-------:
-無 | tag | ```h1.p.a```
+無 | tag | ```htmlh1.p.a```
 \# | id | ```<p id="名稱">段落</p>```
 . | class | ```<p class="名稱">段落</p>```
 
