@@ -76,3 +76,4 @@ Ex:
 4. cursive ==>手寫體
 5. fantasy ==>幻想體
 ```
+![](https://github.com/yucing/wp109b/blob/main/photo/font.png)
