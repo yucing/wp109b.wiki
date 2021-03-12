@@ -60,7 +60,7 @@
 <hr/>
 
 ## Alignment
-* [Alignment](alig.md)
+* [Alignment](align.md)
 <hr/>
 
 ## Border
