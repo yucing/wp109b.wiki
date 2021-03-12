@@ -1,6 +1,5 @@
 ## CSS Selector
 selector {property:value; property:value};
-# 課程:網頁設計 -- 習題專案
 
 欄位 | 內容
 -----|--------
