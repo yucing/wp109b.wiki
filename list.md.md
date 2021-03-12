@@ -16,3 +16,4 @@
         。
 </ol>  ==>有順序的列表(1. 2. 3....etc)
 ```
+![](https://github.com/yucing/wp109b/blob/main/photo/list.png)
