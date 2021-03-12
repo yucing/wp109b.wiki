@@ -1,7 +1,6 @@
 ## CSS Selector
-selector {property:value; property:value};
 ```
-selector {};
+selector {property:value; property:value};
 1.
 #名稱{}
 2.
@@ -11,4 +10,5 @@ selector {};
 ```
 selector | 類別 | 使用
 ------|--------|-----
+無 | tag | h1.p.a
 
