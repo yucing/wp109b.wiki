@@ -1,7 +1,7 @@
 ## CSS Selector
 ```
 selector {property:value; property:value};
-1. ``` *最好只用一次id*
+1. ```
 ```
 #名稱{}
 <p id="名稱">段落</p>
