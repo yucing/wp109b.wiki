@@ -5,5 +5,3 @@ selector {property:value; property:value};
 #名稱{}
 
 ```
-
-| Tables        | Are           | Cool  |
