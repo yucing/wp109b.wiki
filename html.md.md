@@ -65,4 +65,4 @@
 
 ## Border
 * [Border](border.md)
-![](https://github.com/yucing/wp109b/blob/main/%E7%85%A7%E7%89%87/1.png)
+![](https://github.com/yucing/wp109b/blob/main/photo/1.png)
