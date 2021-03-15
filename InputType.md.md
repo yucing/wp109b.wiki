@@ -1,5 +1,5 @@
 ```html
-1. <input type="button"> ==>按鈕
+1. <input type="button">
 
 2. <input type="checkbox">
 
