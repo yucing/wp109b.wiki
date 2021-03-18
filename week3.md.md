@@ -7,11 +7,8 @@
 <hr/>
 
 ## CSS Background
-* [Color](BackgroundColor.md)
-* [Image](BackgroundImage.md)
-* [Repeat](BackgroudRepeat.md)
 * [Background](CSSBackground.md)
 <hr/>
 
 ## CSS Border
-* []()
+* [Border](CSSBorder.md)
