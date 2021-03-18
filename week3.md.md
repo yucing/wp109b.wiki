@@ -7,3 +7,6 @@
 
 ## CSS Background
 * [Color](BackgroundColor.md)
+* [Image](BackgroundImage.md)
+* [Repeat](BackgroudRepeat.md)
+* [Attachment](BackgroundAttachment.md)
