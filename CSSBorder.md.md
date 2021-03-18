@@ -1,3 +1,3 @@
 ```
-1. border-style:
+1. {border-style:;}
 ```
