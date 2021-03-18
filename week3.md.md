@@ -1,9 +1,10 @@
 ## CSS Selector
 * [Selector](selector.md)
-<hr>
+<hr/>
 
 ## CSS Comments
 * [Comment](comment.md)
+<hr/>
 
 ## CSS Background
 * [Color](BackgroundColor.md)
