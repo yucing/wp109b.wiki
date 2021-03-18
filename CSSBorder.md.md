@@ -1,3 +1,3 @@
-```
-1. {border-style:;}
+```html
+1. {border-style:樣式;}
 ```
