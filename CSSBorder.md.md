@@ -6,6 +6,15 @@
 3. n {border-width:nxp nxp;} ==>改變邊線粗細(前面改變上下，後面改變前後)
 
 4.
+n {
+  border-top-style: 樣式;
+  border-right-style: 樣式;
+  border-bottom-style: 樣式;
+  border-left-style: 樣式;
+}
+==>改變四邊邊線
+
+5. n {border: npx 樣式 顏色;} ==>一次宣告全部
 ```
 ## 樣式
 ```
