@@ -30,4 +30,6 @@
 * [Outline](CSSOutline.md)
 <hr/>
 
+## CSS Text
+* [Text](CSSText.md)
 
