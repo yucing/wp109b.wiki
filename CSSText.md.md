@@ -19,4 +19,14 @@ text-decoration:none;
 ==>將字的底線取消
 
 6.
+n {
+text-decoration:位置;
+}
+==>將字的底線放在指定位置 (位置:overline/line-through/underline)
+
+7.
+n {
+text-transform:uppercase/lowercase/capitalize
+}
+==>將所有字轉成大寫/轉成小寫/第一個字改成大寫
 ```
