@@ -26,7 +26,25 @@ text-decoration:位置;
 
 7.
 n {
-text-transform:uppercase/lowercase/capitalize
+text-transform:uppercase/lowercase/capitalize;
 }
 ==>將所有字轉成大寫/轉成小寫/第一個字改成大寫
+
+8.
+n {
+text-indent:npx;
+}
+==>將開頭留白
+
+9.
+n {
+letter-spacing:npx;
+}
+==>調整字跟字間的大小
+
+10.
+n {
+line-height: n;
+}
+==>調整字的間距
 ```
