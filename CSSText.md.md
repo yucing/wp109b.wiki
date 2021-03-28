@@ -13,4 +13,10 @@ unicode-bidi:bidi-override;
 4.img {vertical-align:位置;} ==>改變照片在字中間的位置 (位置:top/middle/bottom)
 
 5.
+n {
+text-decoration:none;
+}
+==>將字的底線取消
+
+6.
 ```
