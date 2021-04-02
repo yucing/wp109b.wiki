@@ -47,4 +47,8 @@ n {
 line-height: n;
 }
 ==>調整字的間距
+
+11. n {font-family: 字型;}  ==>將所有n標記改變字形
+
+12. n {font-size: xxx%;}  ==>將所有n標記的字放大縮小
 ```
