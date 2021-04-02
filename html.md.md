@@ -7,10 +7,6 @@
 * [Input Type](https://github.com/yucing/wp109b/wiki/InputType.md)
 <hr/>
 
-## HTML CSS
-* [CSS](css.md)
-<hr/>
-
 ## List
 * [List](list.md)
 <hr/>
