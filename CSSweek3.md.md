@@ -65,4 +65,13 @@ n {
 19. table {border-collapse: collapse;}  ==>將上下表格框線合併
 
 20. n :nth-child(偶數/奇數) {background-color: 顏色/色碼;}  ==>將所有n標記的偶數/奇數行改變顏色(even/odd)
+
+21.
+n {
+ margin-top: npx;
+ margin-bottom: npx;
+ margin-right: npx;
+ margin-left: npx;
+}
+==>改變四邊空白寬度
 ```
