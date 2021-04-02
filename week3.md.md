@@ -1,8 +1,5 @@
 ## HTML CSS
 * [CSS](CSSweek3.md)
-
-## CSS Comments
-* [Comment](CSScomment.md)
 <hr/>
 
 ## CSS Background
