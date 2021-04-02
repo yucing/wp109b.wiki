@@ -1,5 +1,5 @@
 ## CSS Selector
-* [Selector](selector.md)
+* [Selector](CSSselector.md)
 <hr/>
 
 ## CSS Comments
