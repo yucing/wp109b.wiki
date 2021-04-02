@@ -92,4 +92,6 @@ height: npx;
 width: npx;
 }
 ==>固定高度及寬度
+
+25. n {outline-style:樣式;} ==>改變外框的樣式
 ```
