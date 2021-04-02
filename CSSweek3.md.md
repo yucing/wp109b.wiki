@@ -94,4 +94,57 @@ width: npx;
 ==>固定高度及寬度
 
 25. n {outline-style:樣式;} ==>改變外框的樣式
+
+26. n {color:顏色/色碼;} ==>改變標記n字的顏色
+
+27. n {text-align:位置;} ==>改變標記n字的位置 (位置:center/left/right)
+
+28.
+n {
+direction:rtl;
+unicode-bidi:bidi-override;
+}
+==>將字倒過來
+
+29.img {vertical-align:位置;} ==>改變照片在字中間的位置 (位置:top/middle/bottom)
+
+30.
+n {
+text-decoration:none;
+}
+==>將字的底線取消
+
+31.
+n {
+text-decoration:位置;
+}
+==>將字的底線放在指定位置 (位置:overline/line-through/underline)
+
+32.
+n {
+text-transform:uppercase/lowercase/capitalize;
+}
+==>將所有字轉成大寫/轉成小寫/第一個字改成大寫
+
+33.
+n {
+text-indent:npx;
+}
+==>將開頭留白
+
+34.
+n {
+letter-spacing:npx;
+}
+==>調整字跟字間的大小
+
+35.
+n {
+line-height: n;
+}
+==>調整字的間距
+
+36. n {font-family: 字型;}  ==>將所有n標記改變字形
+
+37. n {font-size: xxx%;}  ==>將所有n標記的字放大縮小
 ```
