@@ -5,14 +5,6 @@
 * [Selector](CSSselector.md)
 <hr/>
 
-<hr/>
-selector | sort | usage
-:------:|:---------:|:-------:
-無 | tag | ```h1.p.a```
-\# | id | ```<p id="名稱">段落</p>```
-. | class | ```<p class="名稱">段落</p>```
-<hr/>
-
 ## CSS Comments
 * [Comment](CSScomment.md)
 <hr/>
@@ -43,4 +35,12 @@ selector | sort | usage
 
 ## CSS Text
 * [Text](CSSText.md)
+<hr/>
+
+## CSS selector
+selector | sort | usage
+:------:|:---------:|:-------:
+無 | tag | ```h1.p.a```
+\# | id | ```<p id="名稱">段落</p>```
+. | class | ```<p class="名稱">段落</p>```
 
