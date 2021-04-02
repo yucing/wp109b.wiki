@@ -1,10 +1,6 @@
 ## HTML CSS
 * [CSS](CSSweek3.md)
 
-## CSS Selector
-* [Selector](CSSselector.md)
-<hr/>
-
 ## CSS Comments
 * [Comment](CSScomment.md)
 <hr/>
@@ -37,7 +33,7 @@
 * [Text](CSSText.md)
 <hr/>
 
-## CSS selector
+## CSS Selector
 selector | sort | usage
 :------:|:---------:|:-------:
 無 | tag | ```h1.p.a```
