@@ -2,10 +2,6 @@
 * [CSS](CSSweek3.md)
 <hr/>
 
-## CSS Outline
-* [Outline](CSSOutline.md)
-<hr/>
-
 ## CSS Text
 * [Text](CSSText.md)
 <hr/>
