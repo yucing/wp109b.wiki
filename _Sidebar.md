@@ -1,5 +1,6 @@
 * [筆記](https://github.com/yucing/wp109b/wiki)
 * [HTML](html.md)
+* [CSS](CSS.md)
 * [第一週](week1.md)
 * [第二週](week2.md)
 * [第三週](week3.md)
