@@ -2,10 +2,6 @@
 * [CSS](CSSweek3.md)
 <hr/>
 
-## CSS Background
-* [Background](CSSBackground.md)
-<hr/>
-
 ## CSS Border
 * [Border](CSSBorder.md)
 <hr/>
