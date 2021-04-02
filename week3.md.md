@@ -2,10 +2,6 @@
 * [CSS](CSSweek3.md)
 <hr/>
 
-## CSS Margins
-* [Margin](CSSMargin.md)
-<hr/>
-
 ## CSS Padding
 * [Padding](CSSPadding.md)
 <hr/>
