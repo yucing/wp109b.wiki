@@ -32,6 +32,7 @@
 
 ## CSS Text
 * [Text](CSSText.md)
+<hr/>
 
 ## CSS Link
 * [Link](CSSLink.md)
