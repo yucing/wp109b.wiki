@@ -4,6 +4,8 @@
 ## CSS Selector
 * [Selector](CSSselector.md)
 <hr/>
+
+<hr/>
 selector | sort | usage
 :------:|:---------:|:-------:
 無 | tag | ```h1.p.a```
