@@ -2,10 +2,6 @@
 * [CSS](CSSweek3.md)
 <hr/>
 
-## CSS Text
-* [Text](CSSText.md)
-<hr/>
-
 ## CSS Selector
 selector | sort | usage
 :------:|:---------:|:-------:
