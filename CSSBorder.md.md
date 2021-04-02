@@ -15,6 +15,12 @@ n {
 ==>改變四邊邊線
 
 5. n {border: npx 樣式 顏色;} ==>一次宣告全部
+
+6. n {border: 數字px 線的種類 顏色/#色碼;}  ==>將所有n標記的字加邊框
+
+7. table {border-collapse: collapse;}  ==>將上下表格框線合併
+
+8. n :nth-child(偶數/奇數) {background-color: 顏色/色碼;}  ==>將所有n標記的偶數/奇數行改變顏色(even/odd)
 ```
 ## 樣式
 ```
