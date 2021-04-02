@@ -25,7 +25,7 @@
 <hr/>
 
 ## CSS align
-* [Align](AlignCSS.md]
+* [Align](AlignCSS.md)
 <hr/>
 
 ## HTML CSS
