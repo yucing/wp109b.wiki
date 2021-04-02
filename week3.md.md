@@ -11,6 +11,13 @@ selector | sort | usage
 . | class | ```<p class="名稱">段落</p>```
 <hr/>
 
+selector | sort | usage
+:------:|:---------:|:-------:
+無 | tag | ```h1.p.a```
+\# | id | ```<p id="名稱">段落</p>```
+. | class | ```<p class="名稱">段落</p>``` 
+
+
 ## CSS Comments
 * [Comment](CSScomment.md)
 <hr/>
