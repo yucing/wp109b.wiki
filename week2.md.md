@@ -8,6 +8,26 @@
 * [HTML Input Type](InputType.md)
 <hr/>
 
+## CSS color
+* [Color](ColorCSS.md)
+<hr/>
+
+## CSS link
+* [Link](LinkCSS.md)
+<hr/>
+
+## CSS font
+* [Font](FontCSS.md)
+<hr/>
+
+## CSS Border
+* [Border](BorderCSS.md)
+<hr/>
+
+## CSS align
+* [Align](AlignCSS.md]
+<hr/>
+
 ## HTML CSS
 * [CSS](Css.md)
 <hr/>
