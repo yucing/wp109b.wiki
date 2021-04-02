@@ -85,4 +85,11 @@ padding-left: npx;
 ==>改變四邊的空白寬度
 
 23. n {padding/margin: 數字px;}  ==>在物件外面/邊框外面加空白
+
+24.
+n {
+height: npx;
+width: npx;
+}
+==>固定高度及寬度
 ```
