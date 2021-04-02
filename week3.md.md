@@ -2,10 +2,6 @@
 * [CSS](CSSweek3.md)
 <hr/>
 
-## CSS Height/Width
-* [HeightWidth](CSSHeightWidth.md)
-<hr/>
-
 ## CSS Outline
 * [Outline](CSSOutline.md)
 <hr/>
