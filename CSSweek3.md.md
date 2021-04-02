@@ -42,4 +42,27 @@ p.名稱{};
 11. n {background-repeat:no-repeat;} ==>不要重複
 
 12. n {background-position: 位置} ==>將背景圖片放在指定位置(位置:center/right/left)
+
+13. n {border-style:樣式;} ==>改變邊線樣式
+
+14. n {border-width:nxp;} ==>改變邊線粗細
+
+15. n {border-width:nxp nxp;} ==>改變邊線粗細(前面改變上下，後面改變前後)
+
+16.
+n {
+  border-top-style: 樣式;
+  border-right-style: 樣式;
+  border-bottom-style: 樣式;
+  border-left-style: 樣式;
+}
+==>改變四邊邊線
+
+17. n {border: npx 樣式 顏色;} ==>一次宣告全部
+
+18. n {border: 數字px 線的種類 顏色/#色碼;}  ==>將所有n標記的字加邊框
+
+19. table {border-collapse: collapse;}  ==>將上下表格框線合併
+
+20. n :nth-child(偶數/奇數) {background-color: 顏色/色碼;}  ==>將所有n標記的偶數/奇數行改變顏色(even/odd)
 ```
