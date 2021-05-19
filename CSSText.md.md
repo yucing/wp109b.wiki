@@ -58,3 +58,13 @@ line-height: n;
 
 15. n {text-shadow: n1px n2px n3px 顏色} ==>將字加入顏色陰影 (n1:x移動 n2:y移動 n3:霧化)
 ```
+<hr/>
+## 字形
+```
+通用字形
+1. sans-serif ==>無襯線體
+2. serif ==>襯線體
+3. monospace ==>等寬體
+4. cursive ==>手寫體
+5. fantasy ==>幻想體
+```
