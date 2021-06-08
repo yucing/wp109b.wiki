@@ -3,6 +3,22 @@
 <hr/>
 
 ## CSS Selector
+* [Selector](week3selector.md)
+<hr/>
+
+## CSS Backgroud
+* [Backgroud](week3backgroud.md)
+<hr/>
+
+## CSS Border
+* [Border](week3border.md)
+<hr/>
+
+## CSS Text
+* [Text](week3text.md)
+<hr/>
+
+## CSS Selector
 selector | sort | usage
 :------:|:---------:|:-------:
 無 | tag | ```h1.p.a```
