@@ -48,24 +48,9 @@ line-height: n;
 }
 ==>調整字的間距
 
-11. n {font-family: 字型;}  ==>將所有n標記改變字形
+11. n {text-shadow: n1px n2px} ==>將字加入陰影 (n1:x移動 n2:y移動)
 
-12. n {font-size: xxx%;}  ==>將所有n標記的字放大縮小
+12. n {text-shadow: n1px n2px 顏色} ==>將字加入顏色陰影 (n1:x移動 n2:y移動)
 
-13. n {text-shadow: n1px n2px} ==>將字加入陰影 (n1:x移動 n2:y移動)
-
-14. n {text-shadow: n1px n2px 顏色} ==>將字加入顏色陰影 (n1:x移動 n2:y移動)
-
-15. n {text-shadow: n1px n2px n3px 顏色} ==>將字加入顏色陰影 (n1:x移動 n2:y移動 n3:霧化)
-```
-<hr/>
-
-## 字形
-```
-通用字形
-1. sans-serif ==>無襯線體
-2. serif ==>襯線體
-3. monospace ==>等寬體
-4. cursive ==>手寫體
-5. fantasy ==>幻想體
+13. n {text-shadow: n1px n2px n3px 顏色} ==>將字加入顏色陰影 (n1:x移動 n2:y移動 n3:霧化)
 ```
