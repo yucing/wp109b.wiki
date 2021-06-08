@@ -41,8 +41,8 @@ selector | sort | usage
 ## CSS Font
 * [Font](week3font.md)
 
-## CSS Icon
-*[Icon](week3iocn.md)
+## CSS Link
+*[Link](week3link.md)
 
 
 
