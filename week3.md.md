@@ -2,7 +2,7 @@
 * [Selector](week3selector.md)
 <hr/>
 
-## CSS Selector
+### CSS Selector
 selector | sort | usage
 :------:|:---------:|:-------:
 無 | tag | ```h1.p.a```
@@ -18,7 +18,7 @@ selector | sort | usage
 * [Border](week3border.md)
 <hr/>
 
-## CSS Border
+### CSS Border
 ```
 1. dotted ==>點
 2. dashed ==>點(長條)
@@ -32,11 +32,14 @@ selector | sort | usage
 10. hidden ==>沒有邊線
 11. mix ==>混合
 ```
+<hr/>
 
 ## CSS Text
 * [Text](week3text.md)
 <hr/>
 
+## CSS Font
+* [Font](week3font.md)
 
 
 
