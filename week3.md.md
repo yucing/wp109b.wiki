@@ -42,7 +42,7 @@ selector | sort | usage
 * [Font](week3font.md)
 
 ## CSS Link
-*[Link](week3link.md)
+* [Link](week3link.md)
 
 
 
