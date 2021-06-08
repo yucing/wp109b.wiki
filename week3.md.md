@@ -2,24 +2,20 @@
 * [Selector](week3selector.md)
 <hr/>
 
-## CSS Backgroud
-* [Backgroud](week3backgroud.md)
-<hr/>
-
-## CSS Border
-* [Border](week3border.md)
-<hr/>
-
-## CSS Text
-* [Text](week3text.md)
-<hr/>
-
 ## CSS Selector
 selector | sort | usage
 :------:|:---------:|:-------:
 無 | tag | ```h1.p.a```
 \# | id | ```<p id="名稱">段落</p>```
 . | class | ```<p class="名稱">段落</p>```
+<hr/>
+
+## CSS Backgroud
+* [Backgroud](week3backgroud.md)
+<hr/>
+
+## CSS Border
+* [Border](week3border.md)
 <hr/>
 
 ## CSS Border
@@ -36,4 +32,12 @@ selector | sort | usage
 10. hidden ==>沒有邊線
 11. mix ==>混合
 ```
+
+## CSS Text
+* [Text](week3text.md)
+<hr/>
+
+
+
+
 
