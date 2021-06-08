@@ -1,7 +1,3 @@
-## HTML CSS
-* [CSS](CSSweek3.md)
-<hr/>
-
 ## CSS Selector
 * [Selector](week3selector.md)
 <hr/>
