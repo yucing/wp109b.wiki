@@ -40,10 +40,14 @@ selector | sort | usage
 
 ## CSS Font
 * [Font](week3font.md)
+<hr/>
 
 ## CSS Link
 * [Link](week3link.md)
+<hr/>
 
+## CSS List
+* [List](week3list.md)
 
 
 
