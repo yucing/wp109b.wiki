@@ -64,12 +64,9 @@ selector | sort | usage
 
 ## CSS Overflow
 * [Overflow](week3overflow.md)
-
-## CSS Combinator
-* [Combinator](week3combinator.md)
 <hr/>
 
-### CSS Combinator
+## CSS Combinator
 Combinator | meanings
 :-----:|:------------:|
 空白| 挑所有標記
