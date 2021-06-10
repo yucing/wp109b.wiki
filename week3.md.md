@@ -72,7 +72,6 @@ selector | sort | usage
 ### CSS Combinator
 Combinator | meanings
 :------:|:---------:
-  | 所有都可以
  > | 挑裡面的第一個標記
  + | 挑外面的第一個標記
  ~ | 挑外面的所有標記
