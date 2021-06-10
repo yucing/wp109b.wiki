@@ -60,6 +60,7 @@
 
 ## CSS Overflow
 * [Overflow](overflow.md)
+<hr/>
 
 ## CSS Combinator
 Combinator | meanings
