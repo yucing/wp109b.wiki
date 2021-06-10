@@ -44,3 +44,11 @@
 
 ## CSS List
 * [List](csslist.md)
+<hr/>
+
+## CSS Display
+* [Display](cssdisplay.md)
+<hr/>
+
+## CSS　Max-width
+* [MaxWidth](max.md)
