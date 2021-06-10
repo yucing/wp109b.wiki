@@ -48,6 +48,9 @@ selector | sort | usage
 
 ## CSS List
 * [List](week3list.md)
+<hr/>
 
+## CSS Display
+* [Display](week3display.md)
 
 
