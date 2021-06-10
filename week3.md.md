@@ -52,5 +52,7 @@ selector | sort | usage
 
 ## CSS Display
 * [Display](week3display.md)
+<hr/>
 
-
+## CSS Max-width
+* [MaxWidth](week3max.md)
