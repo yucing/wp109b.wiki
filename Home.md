@@ -1,9 +1,9 @@
 # 網頁設計課程筆記
 * [HTML](html.md)
 * [CSS](CSS.md)
-* [第一週](week1.md)
-* [第二週](week2.md)
-* [第三週](week3.md)
-* [第四週](week4.md)
+* [第一週HTML](week1.md)
+* [第二週HTML](week2.md)
+* [第三週CSS](week3.md)
+* [第四週CSS](week4.md)
 * [第五週](week5.md)
 * [第六週](week6.md)
