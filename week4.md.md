@@ -17,3 +17,7 @@
 ## CSS Pseudo-element
 * [PseudoElement](week4pseudoelement.md)
 <hr/>
+
+## CSS Opacity
+* [Opacity](week4opacity.md)
+<hr/>
