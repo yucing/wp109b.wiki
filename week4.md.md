@@ -23,5 +23,5 @@
 <hr/>
 
 ## CSS Navigation
-* [Navigation](week4navigation.md)
+看navigation範例
 <hr/>
