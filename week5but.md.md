@@ -4,4 +4,6 @@
 2. onclick='document.getElementById("名稱").innerHTML = "內容"' ==>在指定名稱的物件顯示內容
 
 3. onclick="document.getElementById('名稱').src='圖片'" ==>在指定名稱的物件顯示圖片
+
+4. onclick="document.getElementById('名稱').style.fontSize='3npx'" ==>將指定名稱的物件改變字體大小
 ```
