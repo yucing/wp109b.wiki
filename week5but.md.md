@@ -9,5 +9,5 @@
 
 5. onclick="document.getElementById('名稱').style.display='none'" ==>將指定名稱的物件變不見
 
-6. onclick="window.alert();" ==>顯示警告
+6. onclick="window.alert();" ==>跳出警告視窗
 ```
