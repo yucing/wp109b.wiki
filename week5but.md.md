@@ -10,4 +10,6 @@
 5. onclick="document.getElementById('名稱').style.display='none'" ==>將指定名稱的物件變不見
 
 6. onclick="window.alert();" ==>跳出警告視窗
+
+7. onclick="window.print();" ==>將網頁列印下來
 ```
