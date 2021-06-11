@@ -1,0 +1,6 @@
+```html
+1. onclick="document.getElementById('名稱').innerHTML = Date()" ==>在指定名稱裡的物件顯示時間
+
+2. onclick='document.getElementById("名稱").innerHTML = "內容"' ==>在指定名稱的物件顯示內容
+
+```
