@@ -13,3 +13,7 @@
 ## CSS Pseudo-class
 * [PseudoClass](week4pseudoclass.md)
 <hr/>
+
+## CSS Pseudo-element
+* [PseudoElement](week4pseudoelement.md)
+<hr/>
