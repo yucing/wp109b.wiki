@@ -25,3 +25,11 @@
 ## CSS Navigation
 看navigation範例
 <hr/>
+
+## CSS Image Gallery
+看ImageGallery範例
+<hr/>
+
+## CSS Image Sprite
+看ImageSprite範例
+<hr/>
