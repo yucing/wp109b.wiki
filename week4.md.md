@@ -9,3 +9,7 @@
 ## CSS Inline-block
 * [InlineBlock](week4inlineblock.md)
 <hr/>
+
+## CSS Pseudo-class
+* [PseudoClass](week4pseudoclass.md)
+<hr/>
