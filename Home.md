@@ -6,4 +6,4 @@
 * [第三週CSS](week3.md)
 * [第四週CSS](week4.md)
 * [第五週JS](week5.md)
-* [第六週JS](week6.md)
+* [第八週JS](week8.md)
