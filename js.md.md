@@ -1,3 +1,5 @@
+# JavaScript
+
 ## JavaScript
 * [JS](jss.md)
 
