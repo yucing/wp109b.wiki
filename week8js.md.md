@@ -22,4 +22,6 @@
 11. n.charCodeAt(x) ==>取出第x個字元的unicode
 
 12. n.slice(x) ==>切出第x個字後的內容
+
+13. n.push(x) ==>在n內容再加入一個x
 ```
