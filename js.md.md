@@ -1,5 +1,5 @@
 ## JavaScript
-* [JS](js.md)
+* [JS](jss.md)
 
 ## JS Button
 * [Button](jsbut.md)
