@@ -1,6 +1,7 @@
 # 網頁設計課程筆記
 * [HTML](html.md)
 * [CSS](CSS.md)
+* [JavaScript](JS.md)
 * [第一週HTML](week1.md)
 * [第二週HTML](week2.md)
 * [第三週CSS](week3.md)
