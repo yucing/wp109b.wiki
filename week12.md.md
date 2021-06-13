@@ -10,3 +10,7 @@
 
 ## JS Location
 * [Location](week12loc.md)
+<hr/>
+
+## JS History
+* [History](week12his.md)
