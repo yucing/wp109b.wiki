@@ -18,3 +18,7 @@
 
 ## JS Alert
 * [Alert](week12alert.md)
+<hr/>
+
+## JS Timing
+* [Timing](week12time.md)
