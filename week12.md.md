@@ -6,3 +6,7 @@
 
 ## JS Screen
 * [Screen](week12scr.md)
+<hr/>
+
+## JS Location
+* [Location](week12loc.md)
