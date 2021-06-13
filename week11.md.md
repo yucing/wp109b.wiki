@@ -2,4 +2,3 @@
 
 ## JS Time
 * [Time](week11time.md)
-<hr/>
