@@ -9,5 +9,5 @@
 
 5. window.location.port ==>網站的使用協定埠號
 
-6. window.location.assign() ==>轉到另一個資料夾
+6. window.location.assign() ==>轉到另一個網站
 ```
