@@ -14,3 +14,7 @@
 
 ## JS History
 * [History](week12his.md)
+<hr/>
+
+## JS Alert
+* [Alert](week12alert.md)
