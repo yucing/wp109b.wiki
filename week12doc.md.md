@@ -18,4 +18,6 @@
 9. document.getElementById("name").style.attribute = "" ==>改變屬性
 
 10. document.querySelectorAll("name") ==>選取所有標記
+
+11. addEventListener("觸發", 函式); ==>可觸發多個函式
 ```
