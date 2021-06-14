@@ -14,4 +14,8 @@
 7. document.forms["name"] ==>取得表單
 
 8. document.write(內容) ==>將網站重新寫內容
+
+9. document.getElementById("name").style.attribute = "" ==>改變屬性
+
+10. document.querySelector("name") ==>選取所有標記
 ```
