@@ -19,5 +19,5 @@
 
 10. document.querySelectorAll("name") ==>選取所有標記
 
-11. addEventListener("觸發", 函式); ==>可觸發多個函式
+11. x.addEventListener("觸發", 函式); ==>可觸發多個函式
 ```
