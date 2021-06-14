@@ -22,3 +22,7 @@
 
 ## JS Timing
 * [Timing](week12time.md)
+<hr/>
+
+## JS Document
+* [Document](week12doc.md)
