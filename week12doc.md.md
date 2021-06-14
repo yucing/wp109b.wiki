@@ -17,5 +17,5 @@
 
 9. document.getElementById("name").style.attribute = "" ==>改變屬性
 
-10. document.querySelector("name") ==>選取所有標記
+10. document.querySelectorAll("name") ==>選取所有標記
 ```
