@@ -10,4 +10,6 @@
 5. document.doctype ==>取得文件的型態
 
 6. document.documentElement ==>取得整個html
+
+7. document.forms["name"] ==>取得表單
 ```
