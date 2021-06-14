@@ -12,4 +12,6 @@
 6. document.documentElement ==>取得整個html
 
 7. document.forms["name"] ==>取得表單
+
+8. document.write(內容) ==>將網站重新寫內容
 ```
