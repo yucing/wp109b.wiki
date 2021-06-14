@@ -4,4 +4,10 @@
 2. document.getElementsByTagName("name") ==>找到這個tag的物件
 
 3. document.getElementsByClassName("name") ==>找到這個class的物件
+
+4. document.anchors ==>取得所有超連結
+
+5. document.doctype ==>取得文件的型態
+
+6. document.documentElement ==>取得整個html
 ```
