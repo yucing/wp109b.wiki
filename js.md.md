@@ -10,6 +10,7 @@
 
 ## JS Time
 * [Time](jstime.md)
+<hr/>
 
 ## JS Window
 * [Window](win.md)
