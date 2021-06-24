@@ -22,3 +22,4 @@
 * Time
 ## [第十二週JS](week12.md)
 * Window/Screen/Location/History/Alert/Timing/Document
+## [第十三週JS](week13.md)
