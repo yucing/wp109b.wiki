@@ -23,3 +23,4 @@
 ## [第十二週JS](week12.md)
 * Window/Screen/Location/History/Alert/Timing/Document
 ## [第十三週JS](week13.md)
+* 04-dom/05-bom/06-module/07-storage/08-canvas
