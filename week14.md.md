@@ -10,5 +10,13 @@
 * 08-beautybutton/index
 * 09-chat/index 
 * 10-map/index
+### 11-app/tex
+* tex
+### 11-app/markdown
+* mdit
+### 11-app/infinitescroll
+* infinite-scroll
+### 11-app/htmlEditor
+* HtmlEditor
 ### 08-canvas
 * sketchpad
