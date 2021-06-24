@@ -2,7 +2,7 @@
 ## 例題講解
 ### 04-dom
 * calculator
-* clock -->setInterval/setTimeout
+* clock
 * editable
 * getInner
 * jsStyle
