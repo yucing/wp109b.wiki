@@ -10,7 +10,7 @@
 * onclick
 * showHide
 * translator
-### 05-dom
+### 05-bom
 * hashtag
 * book
 ### 06-module
