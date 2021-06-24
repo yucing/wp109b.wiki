@@ -28,5 +28,7 @@
 * canvasSave
 * painter
 * pingpong
-### 遊戲框架phaser
+<hr/>
+
+## 遊戲框架phaser
 [Phaser](https://phaser.io/)
