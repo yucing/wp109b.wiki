@@ -50,4 +50,3 @@
 
 ## CSS Transition
 * [Transition](week4tran.md)
-<hr/>
