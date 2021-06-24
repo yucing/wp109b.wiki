@@ -4,12 +4,21 @@
 ## [JavaScript](JS.md)
 ## [第一週HTML](week1.md)
 * Github/Wiki/HTML
-## [第二週HTML/CSS(HTML:Form CSS:Color/Box Model/Link/Font/Border/Align)](week2.md)
-## [第三週CSS(Selector/Background/Border/Text/Font/Link/List/Display/Max-width/Position/Overflow/Combinator)](week3.md)
-## [第四週CSS(Float/Clear/Inline-block/Pseudo-class/Opacity/Navigation/Image Gallery/Attribute Selector/Layout/Rounded Corner/Transition)](week4.md)
-## [第五週JS(Button)](week5.md)
-## [第八週JS(JS基本用法)](week8.md)
-## [第九週JS(工作管理員操作)](week9.md)
-## [第十週JS(物件導向)](week10.md)
-## [第十一週JS(Time)](week11.md)
-## [第十二週JS(Window/Screen/Location/History/Alert/Timing/Document)](week12.md)
+## [第二週HTML/CSS](week2.md)
+* HTML:Form CSS:Color/Box Model/Link/Font/Border/Align
+## [第三週CSS](week3.md)
+* Selector/Background/Border/Text/Font/Link/List/Display/Max-width/Position/Overflow/Combinator
+## [第四週CSS](week4.md)
+* Float/Clear/Inline-block/Pseudo-class/Opacity/Navigation/Image Gallery/Attribute Selector/Layout/Rounded Corner/Transition
+## [第五週JS](week5.md)
+* Button
+## [第八週JS](week8.md)
+* JS基本用法
+## [第九週JS](week9.md)
+* 工作管理員操作
+## [第十週JS](week10.md)
+* 物件導向
+## [第十一週JS](week11.md)
+* Time
+## [第十二週JS](week12.md)
+* Window/Screen/Location/History/Alert/Timing/Document
