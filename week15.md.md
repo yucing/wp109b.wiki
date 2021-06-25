@@ -5,3 +5,40 @@
 <hr/>
 
 ## CSS Color
+### [w3school](https://www.w3schools.com/colors/default.asp)
+### Color Tutorial
+* Color Names
+* Color values
+* Color Groups
+* Color Shades
+* Color Picker
+* Color Mixer
+* Color Converter
+* Color RGB
+* Color Metro UI
+* Color Win8
+* Color Flat UI
+* Color Phychology
+### Color Schemes
+* Color Monochromatic
+* Color Analogous
+
+## CSS Icon
+### Icons Tutorial
+* Icons HOME
+### Font Awesome 5
+* Font Awesome
+* Icons Alert
+### Font Awesome 4
+* Icons Brand
+
+## CSS Graphics
+### HTML Game
+* Game Gravity
+* Game Bouncing
+
+## CSS SVG
+### SVG Tutorial
+* SVG Intro
+* SVG Grop Shadows
+* SVG Text
