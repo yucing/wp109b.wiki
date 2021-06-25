@@ -15,4 +15,4 @@
 * [第十三週JS](week13.md)
 * [第十四週JS](week14.md)
 * [第十五週JS/CSS](week15.md)
-* [第十六週CSS](week16.md)
+* [第十六週JS/CSS](week16.md)
