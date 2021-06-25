@@ -95,3 +95,25 @@
 * Image Zoom
 * Image Magnifier Glass
 * Image Comparison Slider
+<hr/>
+
+### Buttons
+* Alert Buttons
+* Outline Buttons
+* Split Buttons
+* Animated Buttons
+* Fading Buttons
+* Button on Image
+* Social Media Buttons
+* Read More Read Less
+* Loading Buttons
+* Download Buttons
+* Pill Buttons
+* Notification Button
+* Icon Buttons
+* Next/prev Buttons
+* More Button in Nav
+* Block Buttons
+* Text Buttons
+* Round Buttons
+* Scroll To Top Button
