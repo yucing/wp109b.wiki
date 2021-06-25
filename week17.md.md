@@ -58,3 +58,40 @@
 
 ###  Images
 * Slideshow
+* Slideshow Gallery
+* Modal Images
+* Lightbox
+* Responsive Image Grid
+* Image Grid
+* Tab Gallery
+* Image Overlay Fade
+* Image Overlay Slide
+* Image Overlay Zoom
+* Image Overlay Title
+* Image Overlay Icon
+* Image Effects
+* Black and White Image
+* Image Text
+* Image Text Blocks
+* Transparent Image Text
+* Full Page Image
+* Form on Image
+* Hero Image
+* Blur Background Image
+* Change Bg on Scroll
+* Side-by-Side Images
+* Rounded Images
+* Avatar Images
+* Responsive Images
+* Center Images
+* Thumbnails
+* Border Around Image
+* Meet the Team
+* Sticky Image
+* Flip an Image
+* Shake an Image
+* Portfolio Gallery
+* Portfolio with Filtering
+* Image Zoom
+* Image Magnifier Glass
+* Image Comparison Slider
