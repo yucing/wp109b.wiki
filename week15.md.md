@@ -5,7 +5,7 @@
 <hr/>
 
 ## CSS Color
-### 請看:[w3school](https://www.w3schools.com/colors/default.asp)
+### 請看 : [w3school](https://www.w3schools.com/colors/default.asp)
 ### Color Tutorial
 * Color Names
 * Color values
