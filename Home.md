@@ -73,4 +73,4 @@
 * CSS Graphics
 * CSS SVG
 * CSS Templates
-## [第十六週CSS](week16.md)
+## [第十六週JS/CSS](week16.md)
