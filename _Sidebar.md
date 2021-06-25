@@ -3,7 +3,7 @@
 * [CSS](CSS.md)
 * [JavaScript](JS.md)
 * [第一週HTML](week1.md)
-* [第二週HTML](week2.md)
+* [第二週HTML/CSS](week2.md)
 * [第三週CSS](week3.md)
 * [第四週CSS](week4.md)
 * [第五週JS](week5.md)
