@@ -71,5 +71,5 @@
 * CSS Color
 * CSS Icon
 * CSS Graphics
-* CSS　SVG
+* CSS SVG
 * CSS Templates
