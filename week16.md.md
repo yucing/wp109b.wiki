@@ -1,6 +1,6 @@
 # 第十六週筆記
 ## CSS Responsive
-### 
+### 請看 : [w3school](https://www.w3schools.com/css/css_rwd_intro.asp)
 * RWD Intro
 * RWD Viewport
 * RWD Grid View
@@ -12,3 +12,9 @@
 <hr/>
 
 ## CSS Grid
+* Grid Intro
+* Grid Container
+* Grid Item
+<hr/>
+
+## CSS
